@@ -8,7 +8,7 @@
 
 3) Query rewriting
    
-  I changed WHERE YEAR(o.order_date) = 2024 to order_date >= '2024-01-01' AND order_date < '2025-01-01' for query to actually use indexing - if I didn't change it, query would have needed to apply that function to every row, performing a full table scan
+  I changed WHERE YEAR(o.order_date) = 2024 to order_date >= '2024-01-01' AND order_date < '2025-01-01' for query to actually use indexing - if I didn't change it, query would have needed to apply     that function to every row, performing a full table scan
 
 5) CTE
    
